@@ -420,7 +420,7 @@ a {
 
 .portfolio-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
 }
 
@@ -465,6 +465,7 @@ a {
 .thumb-1 { background: linear-gradient(135deg, #2563eb, #7c3aed); }
 .thumb-2 { background: linear-gradient(135deg, #059669, #0284c7); }
 .thumb-3 { background: linear-gradient(135deg, #db2777, #9333ea); }
+.thumb-4 { background: linear-gradient(135deg, #f97316, #ea580c); }
 
 .project-info {
   padding: 1.5rem;
